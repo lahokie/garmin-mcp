@@ -11,7 +11,7 @@
 	// Cloudflare account on the first deploy (automatic provisioning).
 	"kv_namespaces": [
 		{
-			"binding": "OAUTH_KV","id": "9601dfad52b74d1998f56c5c4ea10a2b"
+			"binding": "OAUTH_KV"
 		}
 	],
 	"observability": {
